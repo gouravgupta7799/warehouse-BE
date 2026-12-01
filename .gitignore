@@ -1,0 +1,10 @@
+CLAUDE.md
+.claude/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.sqlite3
+db.sqlite3
+staticfiles/
